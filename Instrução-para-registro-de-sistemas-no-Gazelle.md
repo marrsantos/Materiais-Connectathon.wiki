@@ -16,8 +16,6 @@ Management e clique no link "Create an Account".
 
 ![](./media/image1.png)
 
-![](https://github.com/marrsantos/Materiais-Connectathon/wiki/media/image1.png)
-
 ![](./media/image2.png)
 
 Na sequência, preencha os dados para o novo usuário. No campo nome da
