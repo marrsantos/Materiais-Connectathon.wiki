@@ -20,8 +20,10 @@ Management e clique no link "Create an Account".
 
 ![](https://github.com/marrsantos/Materiais-Connectathon/blob/master/Technical%20Instructions/media/image1.png)
 
-![](./media/image2.png){width="3.1395833333333334in"
-height="5.053472222222222in"}
+![](https://github.com/marrsantos/Materiais-Connectathon/blob/master/Technical%20Instructions/media/image1.png)
+
+
+![](./media/image2.png)
 
 Na sequência, preencha os dados para o novo usuário. No campo nome da
 organização, selecione uma organização existente ou clique em “New
