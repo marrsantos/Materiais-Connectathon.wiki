@@ -1,6 +1,3 @@
-*Instrução para registro de sistemas no Gazelle*
-==============================================
-
 Este documento descreve um roteiro para a criação de conta,
 cadastramento organização, contatos e registro de sistemas para a
 organização no sistema Gazelle Test Management.
