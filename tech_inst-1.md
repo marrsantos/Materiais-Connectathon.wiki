@@ -18,8 +18,7 @@ organização.
 Para criar um novo usuário, vá para a página inicial do Gazelle Test
 Management e clique no link "Create an Account".
 
-![](http://github.com/marrsantos/Materiais-Connectathon/media/image1.png){width="3.5819444444444444in"
-height="2.4138888888888888in"}
+![](https://github.com/marrsantos/Materiais-Connectathon/tree/master/Technical%20Instructions/media/image1.png)
 
 ![](./media/image2.png){width="3.1395833333333334in"
 height="5.053472222222222in"}
