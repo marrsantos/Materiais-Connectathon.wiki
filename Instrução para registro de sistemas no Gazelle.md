@@ -3,7 +3,6 @@ cadastramento organização, contatos e registro de sistemas para a
 organização no sistema Gazelle Test Management.
 
 **Criar nova conta de usuário no Gazelle**
-==========================================
 
 *Conceitos:*
 
@@ -15,9 +14,7 @@ organização.
 Para criar um novo usuário, vá para a página inicial do Gazelle Test
 Management e clique no link "Create an Account".
 
-![](https://github.com/marrsantos/Materiais-Connectathon/blob/master/Technical%20Instructions/media/image1.png)
-
-![](https://github.com/marrsantos/Materiais-Connectathon/blob/master/Technical%20Instructions/media/image1.png)
+![](./media/image1.png)
 
 
 ![](./media/image2.png)
