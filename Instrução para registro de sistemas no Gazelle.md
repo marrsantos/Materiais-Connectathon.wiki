@@ -6,7 +6,7 @@ organização no sistema Gazelle Test Management.
 
 *Conceitos:*
 
-Um "usuário" é uma pessoa com login e senha para acessar a ferramenta
+Um "User" é uma pessoa com login e senha para acessar a ferramenta
 Gazelle Test Management. Um usuário no Gazelle está sempre vinculado a
 uma organização, e somente pode visualizar/alterar informações para essa
 organização.
@@ -14,8 +14,8 @@ organização.
 Para criar um novo usuário, vá para a página inicial do Gazelle Test
 Management e clique no link "Create an Account".
 
-![](./media/image1.png)
 
+![](./media/image1.png)
 
 ![](./media/image2.png)
 
